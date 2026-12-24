@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+<meta name="theme-color" content="#1738e8">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="PKS">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="pks-icon-192.png">
+<title>PKS: sumluvinjourney</title>
+<style>
+:root{--blue:#1738e8;--ink:#17191d;--muted:#777b83;--line:#e6e7eb;--paper:#fff;--green:#153d32;--yellow:#e6e0a7;--panel:#202329}
+*{box-sizing:border-box}body{margin:0;background:#fff;color:var(--ink);font-family:Arial,Helvetica,sans-serif;letter-spacing:-.025em}button,input,select,textarea{font:inherit}button{cursor:pointer}.shell{max-width:1500px;margin:auto;padding:0 44px}.top{height:88px;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line)}.brand{font-size:25px;font-weight:700;letter-spacing:-.07em;color:var(--blue)}.nav{display:flex;gap:30px;align-items:center}.nav button{border:0;background:none;color:#686b73;font-size:12px;letter-spacing:.12em;padding:12px 0}.nav button.active{color:var(--blue);border-bottom:2px solid var(--blue)}.user{display:flex;align-items:center;gap:10px;font-size:12px}.avatar{width:38px;height:38px;border-radius:50%;background:#e9eaf0;display:grid;place-items:center;overflow:hidden;color:#555}.avatar img{width:100%;height:100%;object-fit:cover}.page{padding:52px 0 80px}.eyebrow{font-size:10px;letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}h1{font-size:clamp(38px,5vw,68px);letter-spacing:-.075em;font-weight:500;line-height:.98;margin:15px 0 30px}h2{font-size:24px;font-weight:500;letter-spacing:-.055em;margin:0 0 18px}h3{font-size:14px;font-weight:600;letter-spacing:-.02em;margin:0 0 12px}.goal-banner{background:var(--blue);color:white;padding:28px 32px;margin:28px 0 38px;display:flex;justify-content:space-between;align-items:end;gap:20px}.goal-banner .goal{font-size:clamp(22px,3vw,36px);letter-spacing:-.06em;max-width:850px}.tiny{font-size:10px;letter-spacing:.14em;text-transform:uppercase;opacity:.75}.pillars{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.pillar{background:var(--blue);color:white;padding:26px;min-height:220px;display:flex;flex-direction:column;justify-content:space-between;text-align:left;border:0;transition:.2s}.pillar:hover{transform:translateY(-4px);background:#102dca}.pillar .name{font-size:13px;letter-spacing:.12em}.pct{font-size:54px;letter-spacing:-.08em}.level{font-size:12px;opacity:.85}.grid2{display:grid;grid-template-columns:1fr 1fr;gap:18px}.card{border:1px solid var(--line);padding:22px;background:white}.card p{color:var(--muted);font-size:13px;line-height:1.6}.row{display:flex;justify-content:space-between;gap:16px;align-items:center}.stat{font-size:30px;letter-spacing:-.06em}.muted{color:var(--muted)}.section{margin-top:42px}.list{display:grid;gap:10px}.listitem{display:flex;justify-content:space-between;padding:12px 0;border-bottom:1px solid var(--line);font-size:13px}.btn{border:1px solid currentColor;background:transparent;padding:10px 14px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.btn.blue{background:var(--blue);border-color:var(--blue);color:#fff}.btn.light{color:white;border-color:#62666e}.btn.dark{background:#17191d;color:white;border-color:#17191d}.btn:hover{opacity:.8}.edit{border:0;background:none;color:inherit;text-decoration:underline;text-underline-offset:4px;font-size:11px}.physical{background:#17191d;color:#f4f4f1;min-height:calc(100vh - 88px)}.physical .page,.knowledge .page,.social .page{padding-top:48px}.physical .eyebrow,.physical .muted{color:#a5a8ae}.physical .card{background:#202329;border:1px solid #363a42;color:#f4f4f1}.physical .card p{color:#a5a8ae}.physical .btn{color:#f4f4f1}.physical .btn.dark{background:#f4f4f1;color:#17191d}.physical .goal-banner{background:#292d35}.physical .goal-banner .goal{font-size:26px}.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.metric{padding:20px;background:#202329;border:1px solid #363a42}.metric strong{display:block;font-size:30px;font-weight:500;letter-spacing:-.06em;margin:8px 0}.chart{width:100%;height:190px;display:block}.chart text{font-size:10px;fill:currentColor;opacity:.65}.chart .gridline{stroke:currentColor;opacity:.13}.chart .line{fill:none;stroke:var(--blue);stroke-width:2.5}.chart .dot{fill:var(--blue)}.physical .chart .line{stroke:#aab5ff}.physical .chart .dot{fill:#aab5ff}.knowledge{background:var(--green);color:var(--yellow);min-height:calc(100vh - 88px)}.knowledge .eyebrow,.knowledge .muted{color:#b8b28a}.knowledge .card{background:#1b493d;border:1px solid #386456;color:var(--yellow)}.knowledge .card p{color:#c6c09a}.knowledge .btn{color:var(--yellow)}.knowledge .btn.dark{background:var(--yellow);color:var(--green)}.knowledge .goal-banner{background:#214d40}.knowledge table{width:100%;border-collapse:collapse;font-size:12px}.knowledge th,.knowledge td{text-align:left;padding:9px 6px;border-bottom:1px solid #477064}.knowledge input,.knowledge select,.knowledge textarea{background:#153d32;color:var(--yellow);border-color:#527365}.knowledge .chart .line{stroke:#e6e0a7}.knowledge .chart .dot{fill:#e6e0a7}.social{background:#f7f7f8;min-height:calc(100vh - 88px)}.levels{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.levelbtn{padding:25px 15px;border:1px solid #ddd;background:white;text-align:left}.levelbtn.selected{background:var(--blue);color:white;border-color:var(--blue)}.levelbtn strong{display:block;font-size:19px;font-weight:500;margin-bottom:8px}.levelbtn span{font-size:11px;color:inherit;opacity:.7}.formgrid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}.field{display:flex;flex-direction:column;gap:7px;font-size:11px;letter-spacing:.08em;text-transform:uppercase}.field input,.field select,.field textarea,input,select,textarea{width:100%;padding:11px;border:1px solid #d9dbe1;background:white;color:#17191d;outline:none}.field textarea{min-height:70px;resize:vertical}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.modal{position:fixed;inset:0;background:#0008;display:none;place-items:center;padding:20px;z-index:20}.modal.open{display:grid}.dialog{background:white;color:#17191d;padding:26px;width:min(560px,100%);max-height:90vh;overflow:auto}.dialog h2{margin-bottom:22px}.close{float:right;border:0;background:none;font-size:22px}.hidden{display:none!important}.goalrow{display:flex;gap:8px;align-items:center}.goalrow input{flex:1}.note{font-size:11px;color:var(--muted);line-height:1.5}.footer{font-size:10px;color:#999;margin-top:50px;letter-spacing:.06em}.smallcards{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}.smallcards .card{padding:17px}.smallcards strong{font-size:25px;font-weight:500;display:block;margin-top:8px}.records{display:grid;grid-template-columns:repeat(5,1fr);gap:10px}.records .metric{background:transparent;border-color:#3b3f46}.records .metric strong{font-size:22px}.bar{height:5px;background:#ddd;margin-top:12px}.bar span{display:block;height:100%;background:var(--blue)}@media(max-width:850px){.shell{padding:0 20px}.top{height:auto;min-height:78px;flex-wrap:wrap;padding:15px 0;gap:12px}.nav{order:3;width:100%;justify-content:space-between;gap:8px}.pillars,.grid2,.metrics,.smallcards,.records{grid-template-columns:1fr 1fr}.levels{grid-template-columns:1fr 1fr}.goal-banner{align-items:start;flex-direction:column}.formgrid{grid-template-columns:1fr}}@media(max-width:520px){.pillars,.metrics,.smallcards,.records{grid-template-columns:1fr}.nav button{font-size:9px}.page{padding-top:34px}}
+@supports(padding:max(0px)){body{padding-bottom:env(safe-area-inset-bottom)}}
+@media (pointer:coarse){button,.btn,.nav button,.levelbtn{min-height:44px}.shell{padding-left:clamp(16px,3vw,44px);padding-right:clamp(16px,3vw,44px)}}
+</style>
+</head>
+<body>
+<div class="shell">
+<header class="top">
+  <div class="brand">PKS: sumluvinjourney</div>
+  <nav class="nav" aria-label="Main navigation">
+    <button class="active" data-page="home">OVERVIEW</button>
+    <button data-page="physical">PHYSICAL</button>
+    <button data-page="knowledge">KNOWLEDGE</button>
+    <button data-page="social">SOCIAL</button>
+  </nav>
+  <div class="user"><label class="avatar" for="avatarFile" id="avatar"><span>+</span></label><input id="avatarFile" type="file" accept="image/*" hidden><div><div id="usernameDisplay">your username</div><button class="edit" id="profileEdit">EDIT PROFILE</button></div><div class="actions" style="margin:0"><button class="btn" id="exportData" type="button">BACK UP DATA</button><label class="btn" style="cursor:pointer">RESTORE<input id="importData" type="file" accept="application/json,.json" hidden></label></div></div>
+</header>
+</div>
+<main id="home" class="shell page">
+  <div class="eyebrow">PERSONAL DEVELOPMENT / OVERVIEW</div>
+  <h1>Become who you<br>intend to be.</h1>
+  <div class="goal-banner"><div><div class="tiny">CURRENT OVERALL GOAL</div><div class="goal" id="overallGoal">Become the best version of myself.</div></div><button class="btn light" data-edit="overallGoal">EDIT GOAL</button></div>
+  <div class="pillars" id="pillarCards"></div>
+  <section class="section grid2">
+    <div class="card"><div class="eyebrow">DEVELOPMENT SNAPSHOT</div><h2>Overall development</h2><div class="stat" id="overallPct">—</div><p>Average of your three pillar scores. Your records and milestones build these scores over time.</p></div>
+    <div class="card"><div class="eyebrow">CURRENT FOCUS</div><h2>Active goals</h2><div id="activeGoals" class="list"></div></div>
+  </section>
+  <section class="section"><div class="row"><h2>Recent achievements</h2><span class="eyebrow">YOUR HISTORY</span></div><div id="achievements" class="list"></div></section>
+  <div class="footer">PKS: SUMLUVINJOURNEY · YOUR DEVELOPMENT, DOCUMENTED. DATA IS STORED ON THIS DEVICE — EXPORT BACKUPS REGULARLY.</div>
+</main>
+
+<main id="physical" class="physical hidden">
+<div class="shell page">
+  <div class="eyebrow">01 / PHYSICAL DEVELOPMENT</div><h1>Performance.<br>Consistency. Progress.</h1>
+  <div class="goal-banner"><div><div class="tiny">MAIN GOAL</div><div class="goal" id="physicalMain">Build consistent, sustainable training.</div></div><button class="btn light" data-edit="physicalMain">EDIT</button></div>
+  <div class="row" style="margin-bottom:12px"><div><div class="tiny">SHORT-TERM GOAL</div><div id="physicalShort">Complete this month's planned sessions.</div></div><button class="edit" data-edit="physicalShort">EDIT</button></div>
+  <div class="metrics">
+    <div class="metric"><div class="eyebrow">PHYSICAL SCORE</div><strong id="physicalScore">0%</strong><div class="level" id="physicalLevel">Gave up</div></div>
+    <div class="metric"><div class="eyebrow">SESSIONS THIS YEAR</div><strong id="sessionCount">0</strong><div class="muted">Logged training sessions</div></div>
+    <div class="metric"><div class="eyebrow">AVG. EFFECTIVENESS</div><strong id="physicalAvg">—</strong><div class="muted">Out of 10</div></div>
+    <div class="metric"><div class="eyebrow">CHANGE VS LAST MONTH</div><strong id="monthChange">—</strong><div class="muted">Training records</div></div>
+  </div>
+  <section class="section grid2">
+    <div class="card"><div class="row"><h2>Training effectiveness</h2><button class="btn" data-log="training">ADD ENTRY</button></div><p>Effectiveness rating for each session, plotted across the year.</p><canvas class="chart" id="trainingChart"></canvas></div>
+    <div class="card"><h2>Training distribution</h2><p>Sessions by training type.</p><div id="trainingBreakdown" class="list"></div></div>
+  </section>
+  <section class="section grid2">
+    <div class="card"><h2>2,000m performance</h2><canvas class="chart" id="twoKChart"></canvas><button class="btn" data-log="rowing">ADD ROWING RESULT</button></div>
+    <div class="card"><h2>500m performance</h2><canvas class="chart" id="fiveChart"></canvas><button class="btn" data-log="rowing">ADD ROWING RESULT</button></div>
+  </section>
+  <section class="section"><h2>Personal records</h2><div class="records">
+    <div class="metric"><div class="eyebrow">BEST 500M</div><strong id="best500">—</strong></div><div class="metric"><div class="eyebrow">BEST 2K</div><strong id="best2k">—</strong></div><div class="metric"><div class="eyebrow">SESSIONS</div><strong id="recordSessions">0</strong></div><div class="metric"><div class="eyebrow">LONGEST STREAK</div><strong id="streak">0 days</strong></div><div class="metric"><div class="eyebrow">AVG. EFFECTIVENESS</div><strong id="recordAvg">—</strong></div>
+  </div></section>
+  <section class="section grid2">
+    <div class="card"><h2>Measurements</h2><div class="formgrid"><label class="field">Body weight (kg)<input id="weightInput" type="number" step=".1" placeholder="Update weight"></label><label class="field">Height (cm)<input id="heightInput" type="number" step=".1" placeholder="Update height"></label></div><div class="actions"><button class="btn dark" id="saveMeasurements">SAVE MEASUREMENTS</button></div><div id="measureHistory" class="list" style="margin-top:15px"></div></div>
+    <div class="card"><h2>Development analysis</h2><p id="physicalAnalysis">Log sessions to build a picture of your training consistency and effectiveness. This section will use your actual records rather than inventing conclusions.</p><h3>Tips & plan</h3><p id="physicalTips">Add a goal to receive a focused plan based on that goal.</p></div>
+  </section>
+  <section class="section"><div class="row"><h2>Additional goals & milestones</h2><button class="btn" data-log="goalPhysical">ADD GOAL</button></div><div id="physicalGoals" class="list"></div></section>
+</div></main>
+
+<main id="knowledge" class="knowledge hidden">
+<div class="shell page">
+  <div class="eyebrow">02 / KNOWLEDGE & INTELLECTUAL DEVELOPMENT</div><h1>Learn deliberately.</h1>
+  <div class="goal-banner"><div><div class="tiny">MAIN GOAL</div><div class="goal" id="knowledgeMain">Build a strong foundation of knowledge.</div></div><button class="btn light" data-edit="knowledgeMain">EDIT</button></div>
+  <div class="row" style="margin-bottom:30px"><div><div class="tiny">SHORT-TERM GOAL</div><div id="knowledgeShort">Improve understanding across current subjects.</div></div><button class="edit" data-edit="knowledgeShort">EDIT</button></div>
+  <section class="section">
+    <div class="row"><h2>Current academic performance</h2><button class="btn" data-log="grade">ADD ASSESSMENT</button></div>
+    <div class="grid2"><div class="card"><h3>Subject data sheet</h3><div style="overflow:auto"><table><thead><tr><th>Subject</th><th>Latest %</th><th>GCSE</th><th>Date</th></tr></thead><tbody id="gradeTable"></tbody></table></div></div><div class="card"><h3>Latest grades by subject</h3><canvas class="chart" id="gradesChart"></canvas><div class="note">Bars show latest recorded percentages. GCSE equivalents are displayed alongside them.</div></div></div>
+  </section>
+  <section class="section grid2">
+    <div class="card"><h2>Assessment progression</h2><canvas class="chart" id="assessmentChart"></canvas><p>Historical assessment results, with separate subject series.</p></div>
+    <div class="card"><h2>Study effectiveness</h2><canvas class="chart" id="studyEffectChart"></canvas><p>Average effectiveness rating per week, calculated from your session ratings.</p></div>
+  </section>
+  <section class="section">
+    <div class="row"><h2>Hours studied / this year</h2><button class="btn" data-log="study">ADD STUDY ENTRY</button></div>
+    <div class="card"><canvas class="chart" id="studyHoursChart" style="height:260px"></canvas><div class="note">Weekly totals, with each subject represented by its own colour. New weeks are added as you log study.</div><div id="studyLegend" class="list" style="margin-top:12px"></div></div>
+  </section>
+  <section class="section">
+    <div class="row"><h2>Non-curricular</h2><span class="eyebrow">COUNTERS</span></div>
+    <div class="smallcards">
+      <div class="card"><div class="eyebrow">BOOKS / THIS MONTH</div><strong id="booksCount">0</strong><div class="actions"><button class="btn" data-counter="books">+ ADD</button></div></div>
+      <div class="card"><div class="eyebrow">NON-FICTION PIECES / THIS MONTH</div><strong id="piecesCount">0</strong><div class="actions"><button class="btn" data-counter="pieces">+ ADD</button></div></div>
+      <div class="card"><div class="eyebrow">KNOWLEDGE EVENTS / THIS YEAR</div><strong id="eventsCount">0</strong><div class="actions"><button class="btn" data-counter="events">+ ADD</button></div></div>
+    </div>
+  </section>
+  <section class="section"><div class="row"><h2>Additional goals & milestones</h2><button class="btn" data-log="goalKnowledge">ADD GOAL</button></div><div id="knowledgeGoals" class="list"></div></section>
+</div></main>
+
+<main id="social" class="social hidden"><div class="shell page">
+  <div class="eyebrow">03 / SOCIAL DEVELOPMENT</div><h1>Connection.</h1>
+  <p class="muted">Select the level that best reflects your current social development.</p>
+  <div class="levels" id="socialLevels">
+    <button class="levelbtn" data-level="0"><strong>Closed off</strong><span>LEVEL 01</span></button>
+    <button class="levelbtn" data-level="1"><strong>Quiet</strong><span>LEVEL 02</span></button>
+    <button class="levelbtn" data-level="2"><strong>Extrovert</strong><span>LEVEL 03</span></button>
+    <button class="levelbtn" data-level="3"><strong>Charismatic</strong><span>LEVEL 04</span></button>
+  </div>
+  <div class="section card"><div class="eyebrow">CURRENT SOCIAL LEVEL</div><h2 id="socialCurrent">Quiet</h2><p>Your selection is saved to your local prototype data.</p></div>
+</div></main>
+
+<div class="modal" id="modal"><div class="dialog"><button class="close" id="closeModal">×</button><div class="eyebrow">ADD TO YOUR RECORD</div><h2 id="modalTitle">New entry</h2><form id="entryForm"><div id="formFields" class="formgrid"></div><div class="actions"><button class="btn dark" type="submit">SAVE ENTRY</button><button class="btn" type="button" id="cancelModal">CANCEL</button></div></form></div></div>
+<div class="modal" id="editModal"><div class="dialog"><button class="close" id="closeEdit">×</button><div class="eyebrow">EDIT PROFILE / GOAL</div><h2 id="editTitle">Edit</h2><form id="editForm"><div id="editFields"></div><div class="actions"><button class="btn dark" type="submit">SAVE</button></div></form></div></div>
+<script>
+const subjects=["Maths","Physics","Chemistry","Biology","English","English Literature","History","Philosophy","Spanish","Art","Drama"];
+const colours=["#e6e0a7","#b6d6c8","#d6b9a0","#c1c7ec","#e5b8b8","#9cc6c2","#d6d19a","#c8b1dc","#a8c1df","#e4c58e","#b8c9a1"];
+const defaults={username:"your username",description:"",avatar:"",overallGoal:"Become the best version of myself.",physicalMain:"Build consistent, sustainable training.",physicalShort:"Complete this month's planned sessions.",knowledgeMain:"Build a strong foundation of knowledge.",knowledgeShort:"Improve understanding across current subjects.",social:1,training:[],rowing:[],measurements:[],grades:[],study:[],goalsPhysical:[],goalsKnowledge:[],achievements:[],counters:{books:0,pieces:0,events:0},counterMonth:"",counterYear:""};
+let data={...defaults,...JSON.parse(localStorage.getItem("pks_data")||"{}")};
+function save(){localStorage.setItem("pks_data",JSON.stringify(data));render()}
+function esc(s){return String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]))}
+function levelFor(p,labels){return p<40?labels[0]:p<60?labels[1]:p<80?labels[2]:labels[3]}
+function physicalScore(){if(!data.training.length)return 0;let consistency=Math.min(100,data.training.length/80*100);let effectiveness=data.training.reduce((a,b)=>a+b.rating,0)/data.training.length*10;let perf=data.rowing.length?Math.min(100,50+Math.max(0,data.rowing.length-1)*5):50;let goals=data.goalsPhysical.length?data.goalsPhysical.filter(g=>g.done).length/data.goalsPhysical.length*100:50;return Math.round(consistency*.35+effectiveness*.25+perf*.25+goals*.15)}
+function knowledgeScore(){let grade=data.grades.length?data.grades.slice(-1)[0].percent:0;let study=data.study.length?Math.min(100,data.study.reduce((s,x)=>s+x.hours,0)/300*100):0;let noncurr=Math.min(100,(data.counters.books*5+data.counters.pieces*2+data.counters.events*10));return Math.round(grade*.55+study*.35+noncurr*.10)}
+function render(){
+ document.getElementById("usernameDisplay").textContent=data.username;
+ document.getElementById("avatar").innerHTML=data.avatar?`<img src="${data.avatar}">`:"<span>+</span>";
+ document.getElementById("overallGoal").textContent=data.overallGoal;
+ document.getElementById("physicalMain").textContent=data.physicalMain;document.getElementById("physicalShort").textContent=data.physicalShort;
+ document.getElementById("knowledgeMain").textContent=data.knowledgeMain;document.getElementById("knowledgeShort").textContent=data.knowledgeShort;
+ const ps=physicalScore(),ks=knowledgeScore(),ss=[0,40,70,90][data.social]||0,pl=levelFor(ps,["Gave up","Taking a break","Consistent growth","Olympian"]),kl=levelFor(ks,["Severely behind","Developing","Top of year","Harvard level"]),sl=["Closed off","Quiet","Extrovert","Charismatic"][data.social];
+ document.getElementById("pillarCards").innerHTML=[["PHYSICAL",ps,pl,"physical"],["KNOWLEDGE",ks,kl,"knowledge"],["SOCIAL",ss,sl,"social"]].map(x=>`<button class="pillar" data-page="${x[3]}"><span class="name">${x[0]}</span><span><span class="pct">${x[1]}%</span><br><span class="level">${x[2]}</span></span></button>`).join("");
+ document.getElementById("overallPct").textContent=Math.round((ps+ks+ss)/3)+"%";
+ document.getElementById("activeGoals").innerHTML=[["Physical",data.physicalMain],["Knowledge",data.knowledgeMain],["Overall",data.overallGoal]].map(x=>`<div class="listitem"><span>${x[0]}</span><span>${esc(x[1])}</span></div>`).join("");
+ document.getElementById("achievements").innerHTML=data.achievements.length?data.achievements.slice(-5).reverse().map(x=>`<div class="listitem"><span>${esc(x.text)}</span><span class="muted">${esc(x.date)}</span></div>`).join(""):'<p class="muted">Completed goals and milestones will appear here.</p>';
+ document.getElementById("physicalScore").textContent=ps+"%";document.getElementById("physicalLevel").textContent=pl;
+ document.getElementById("sessionCount").textContent=data.training.length;document.getElementById("recordSessions").textContent=data.training.length;
+ let avg=data.training.length?(data.training.reduce((s,x)=>s+x.rating,0)/data.training.length).toFixed(1):"—";
+ document.getElementById("physicalAvg").textContent=avg;document.getElementById("recordAvg").textContent=avg;
+ let thisMonth=data.training.filter(x=>x.date.slice(0,7)===new Date().toISOString().slice(0,7)).length;
+ let prev=new Date();prev.setMonth(prev.getMonth()-1);let prevMonth=data.training.filter(x=>x.date.slice(0,7)===prev.toISOString().slice(0,7)).length;
+ document.getElementById("monthChange").textContent=prevMonth?((thisMonth-prevMonth)>0?"+":"")+(thisMonth-prevMonth):"—";
+ const types=["Ergo rowing","On-water rowing","Weight training","Cardio"];document.getElementById("trainingBreakdown").innerHTML=types.map(t=>`<div class="listitem"><span>${t}</span><strong>${data.training.filter(x=>x.type===t).length}</strong></div>`).join("");
+ const best=(key)=>{let a=data.rowing.filter(x=>x[key]).map(x=>x[key]);return a.length?formatTime(Math.min(...a)):"—"};
+ document.getElementById("best500").textContent=best("five");document.getElementById("best2k").textContent=best("two");
+ document.getElementById("streak").textContent=longestStreak()+" days";
+ document.getElementById("physicalAnalysis").textContent=data.training.length?`You've logged ${data.training.length} training sessions with an average effectiveness rating of ${avg}/10. The charts show your recorded pattern; add more entries to make longer-term comparisons meaningful.`:"No training pattern is available yet. Add sessions over time to build your analysis.";
+ document.getElementById("physicalTips").textContent=`Current goal: ${data.physicalMain} Short-term focus: ${data.physicalShort} Review your own training notes and ratings when planning the next session.`;
+ document.getElementById("physicalGoals").innerHTML=goalHTML(data.goalsPhysical,"physical");
+ document.getElementById("knowledgeGoals").innerHTML=goalHTML(data.goalsKnowledge,"knowledge");
+ document.getElementById("gradeTable").innerHTML=subjects.map(s=>{let g=data.grades.filter(x=>x.subject===s).slice(-1)[0];return `<tr><td>${s}</td><td>${g?g.percent+"%":"—"}</td><td>${g?gcse(g.percent):"—"}</td><td>${g?g.date:"—"}</td></tr>`}).join("");
+ document.getElementById("booksCount").textContent=data.counters.books;document.getElementById("piecesCount").textContent=data.counters.pieces;document.getElementById("eventsCount").textContent=data.counters.events;
+ document.getElementById("socialCurrent").textContent=sl;document.querySelectorAll(".levelbtn").forEach(b=>b.classList.toggle("selected",+b.dataset.level===data.social));
+ document.getElementById("measureHistory").innerHTML=data.measurements.slice(-6).reverse().map(m=>`<div class="listitem"><span>${m.date}</span><span>${m.weight?m.weight+" kg":""} ${m.height?m.height+" cm":""}</span></div>`).join("");
+ drawAll();
+}
+function goalHTML(arr,kind){return arr.length?arr.map((g,i)=>`<div class="listitem"><span>${g.done?"✓ ":""}${esc(g.text)}</span><span><button class="edit" data-done="${kind}:${i}">${g.done?"COMPLETED":"COMPLETE"}</button> <button class="edit" data-delete="${kind}:${i}">REMOVE</button></span></div>`).join(""):'<p class="muted">No additional goals yet.</p>'}
+function gcse(p){return p>=90?"9":p>=80?"8":p>=70?"7":p>=60?"6":p>=50?"5":p>=40?"4":p>=30?"3":p>=20?"2":"1"}
+function formatTime(sec){let m=Math.floor(sec/60),s=(sec%60).toFixed(1).padStart(4,"0");return `${m}:${s}`}
+function longestStreak(){let days=[...new Set(data.training.map(x=>x.date))].sort();let best=0,cur=0,last=null;days.forEach(d=>{let n=new Date(d+"T12:00:00");if(last&&((n-last)/86400000)===1)cur++;else cur=1;best=Math.max(best,cur);last=n});return best}
+function drawChart(id,series,opts={}){let c=document.getElementById(id);if(!c)return;let w=c.clientWidth||500,h=c.clientHeight||190,dpr=window.devicePixelRatio||1;c.width=w*dpr;c.height=h*dpr;let ctx=c.getContext("2d");ctx.scale(dpr,dpr);let pad={l:30,r:12,t:12,b:25},cw=w-pad.l-pad.r,ch=h-pad.t-pad.b;let all=series.flatMap(s=>s.values.map(v=>v.y)).filter(v=>Number.isFinite(v));if(!all.length){ctx.fillStyle=getComputedStyle(c).color;ctx.globalAlpha=.5;ctx.font="12px Arial";ctx.fillText("Your data will appear here as you add entries.",pad.l, h/2);return}let min=opts.min??Math.min(0,...all),max=opts.max??Math.max(10,...all);if(max===min)max=min+1;ctx.strokeStyle=getComputedStyle(c).color;ctx.globalAlpha=.14;for(let i=0;i<4;i++){let y=pad.t+ch*i/3;ctx.beginPath();ctx.moveTo(pad.l,y);ctx.lineTo(w-pad.r,y);ctx.stroke()}series.forEach((s,si)=>{if(!s.values.length)return;ctx.strokeStyle=s.color||"#1738e8";ctx.fillStyle=s.color||"#1738e8";ctx.lineWidth=2;ctx.beginPath();s.values.forEach((v,i)=>{let x=pad.l+(s.values.length===1?cw/2:i*cw/Math.max(1,s.values.length-1)),y=pad.t+ch-(v.y-min)/(max-min)*ch;i?ctx.lineTo(x,y):ctx.moveTo(x,y)});ctx.stroke();s.values.forEach((v,i)=>{let x=pad.l+(s.values.length===1?cw/2:i*cw/Math.max(1,s.values.length-1)),y=pad.t+ch-(v.y-min)/(max-min)*ch;ctx.beginPath();ctx.arc(x,y,3,0,Math.PI*2);ctx.fill()})});ctx.fillStyle=getComputedStyle(c).color;ctx.globalAlpha=.6;ctx.font="10px Arial";ctx.fillText(String(max.toFixed(0)),2,pad.t+4);ctx.fillText(String(min.toFixed(0)),2,h-pad.b)}
+function drawAll(){
+ drawChart("trainingChart",[{color:"#aab5ff",values:data.training.map(x=>({y:x.rating}))}],{min:0,max:10});
+ drawChart("twoKChart",[{color:"#aab5ff",values:data.rowing.filter(x=>x.two).map(x=>({y:x.two}))}],{min:Math.min(400,...data.rowing.filter(x=>x.two).map(x=>x.two)),max:Math.max(500, ...data.rowing.filter(x=>x.two).map(x=>x.two))});
+ drawChart("fiveChart",[{color:"#aab5ff",values:data.rowing.filter(x=>x.five).map(x=>({y:x.five}))}],{min:Math.min(80,...data.rowing.filter(x=>x.five).map(x=>x.five)),max:Math.max(200,...data.rowing.filter(x=>x.five).map(x=>x.five))});
+ let latest=subjects.map((s,i)=>{let g=data.grades.filter(x=>x.subject===s).slice(-1)[0];return {y:g?g.percent:0,color:colours[i]}});drawChart("gradesChart",latest.map((x,i)=>({color:x.color,values:[{y:x.y}]})),{min:0,max:100});
+ let hist=subjects.map((s,i)=>({color:colours[i],values:data.grades.filter(g=>g.subject===s).map(g=>({y:g.percent}))}));drawChart("assessmentChart",hist,{min:0,max:100});
+ let byWeek={};data.study.forEach(x=>{let d=new Date(x.date+"T12:00:00"),start=new Date(d);start.setDate(d.getDate()-((d.getDay()+6)%7));let key=start.toISOString().slice(0,10);byWeek[key]??={};byWeek[key][x.subject]=(byWeek[key][x.subject]||0)+x.hours});
+ let weeks=Object.keys(byWeek).sort();let studySeries=subjects.map((s,i)=>({color:colours[i],values:weeks.map(w=>({y:byWeek[w][s]||0}))}));drawChart("studyHoursChart",studySeries,{min:0,max:Math.max(5,...Object.values(byWeek).flatMap(x=>Object.values(x)))});
+ document.getElementById("studyLegend").innerHTML=subjects.map((s,i)=>`<div class="listitem"><span><span style="display:inline-block;width:9px;height:9px;background:${colours[i]};margin-right:8px"></span>${s}</span><span class="muted">${data.study.filter(x=>x.subject===s).reduce((a,b)=>a+b.hours,0).toFixed(1)} h</span></div>`).join("");
+ let eff={};data.study.forEach(x=>{let d=new Date(x.date+"T12:00:00"),start=new Date(d);start.setDate(d.getDate()-((d.getDay()+6)%7));let key=start.toISOString().slice(0,10);(eff[key]??=[]).push(x.rating)});drawChart("studyEffectChart",[{color:"#e6e0a7",values:Object.keys(eff).sort().map(k=>({y:eff[k].reduce((a,b)=>a+b,0)/eff[k].length}))}],{min:0,max:10});
+}
+let currentForm="";
+function field(label,name,type="text",extra=""){return `<label class="field">${label}<input name="${name}" type="${type}" ${extra} required></label>`}
+function selectField(label,name,opts){return `<label class="field">${label}<select name="${name}">${opts.map(o=>`<option>${o}</option>`).join("")}</select></label>`}
+function openForm(kind){currentForm=kind;let fields="",title="";
+ if(kind==="training"){title="Log training session";fields=field("Date","date","date",`value="${new Date().toISOString().slice(0,10)}"`)+selectField("Training type","type",["Ergo rowing","On-water rowing","Weight training","Cardio"])+field("Effectiveness / 10","rating","number",'min="1" max="10" step="1" placeholder="1–10"')+'<label class="field">Session notes<textarea name="notes" placeholder="Optional notes"></textarea></label>'}
+ if(kind==="rowing"){title="Add rowing result";fields=field("Date","date","date",`value="${new Date().toISOString().slice(0,10)}"`)+field("500m time (seconds)","five","number",'min="1" step=".1" placeholder="e.g. 145.2"')+field("2K time (seconds)","two","number",'min="1" step=".1" placeholder="e.g. 510.0"')}
+ if(kind==="study"){title="Log study session";fields=field("Date","date","date",`value="${new Date().toISOString().slice(0,10)}"`)+selectField("Subject","subject",subjects)+field("Hours studied","hours","number",'min=".1" max="24" step=".1"')+field("Effectiveness / 10","rating","number",'min="1" max="10" step="1"')}
+ if(kind==="grade"){title="Add assessment result";fields=selectField("Subject","subject",subjects)+field("Assessment date","date","date",`value="${new Date().toISOString().slice(0,10)}"`)+field("Percentage","percent","number",'min="0" max="100" step="1"')}
+ if(kind.startsWith("goal")){title="Add additional goal";fields=field("Goal","text","text",'placeholder="Describe the goal"')}
+ document.getElementById("modalTitle").textContent=title;document.getElementById("formFields").innerHTML=fields;document.getElementById("modal").classList.add("open");
+}
+document.querySelectorAll("[data-page]").forEach(b=>b.addEventListener("click",()=>showPage(b.dataset.page)));
+function showPage(p){document.querySelectorAll("main").forEach(m=>m.classList.add("hidden"));document.getElementById(p).classList.remove("hidden");document.querySelectorAll(".nav button").forEach(b=>b.classList.toggle("active",b.dataset.page===p));window.scrollTo(0,0);drawAll()}
+document.addEventListener("click",e=>{
+ let l=e.target.closest("[data-log]");if(l)openForm(l.dataset.log);
+ let c=e.target.closest("[data-counter]");if(c){let k=c.dataset.counter;data.counters[k]++;save()}
+ let ed=e.target.closest("[data-edit]");if(ed)editValue(ed.dataset.edit);
+ let dn=e.target.closest("[data-done]");if(dn){let [k,i]=dn.dataset.done.split(":");let arr=k==="physical"?data.goalsPhysical:data.goalsKnowledge;arr[i].done=!arr[i].done;if(arr[i].done)data.achievements.push({text:arr[i].text,date:new Date().toISOString().slice(0,10)});save()}
+ let del=e.target.closest("[data-delete]");if(del){let [k,i]=del.dataset.delete.split(":");(k==="physical"?data.goalsPhysical:data.goalsKnowledge).splice(+i,1);save()}
+});
+document.getElementById("entryForm").addEventListener("submit",e=>{e.preventDefault();let f=Object.fromEntries(new FormData(e.target));if(currentForm==="training")data.training.push({...f,rating:+f.rating});if(currentForm==="rowing"){data.rowing.push({date:f.date,five:+f.five||null,two:+f.two||null});}if(currentForm==="study")data.study.push({...f,hours:+f.hours,rating:+f.rating});if(currentForm==="grade")data.grades.push({...f,percent:+f.percent});if(currentForm==="goalPhysical")data.goalsPhysical.push({text:f.text,done:false});if(currentForm==="goalKnowledge")data.goalsKnowledge.push({text:f.text,done:false});document.getElementById("modal").classList.remove("open");e.target.reset();save()});
+function editValue(key){let title=key.replace(/([A-Z])/g," $1"),value=data[key]||"";document.getElementById("editTitle").textContent="Edit "+title;document.getElementById("editFields").innerHTML=`<label class="field">${title}<input name="value" value="${esc(value)}" required></label>`;document.getElementById("editForm").dataset.key=key;document.getElementById("editModal").classList.add("open")}
+document.getElementById("editForm").addEventListener("submit",e=>{e.preventDefault();data[e.target.dataset.key]=new FormData(e.target).get("value");document.getElementById("editModal").classList.remove("open");save()});
+["closeModal","cancelModal"].forEach(id=>document.getElementById(id).onclick=()=>document.getElementById("modal").classList.remove("open"));document.getElementById("closeEdit").onclick=()=>document.getElementById("editModal").classList.remove("open");
+document.querySelectorAll(".levelbtn").forEach(b=>b.onclick=()=>{data.social=+b.dataset.level;save()});
+document.getElementById("profileEdit").onclick=()=>{document.getElementById("editTitle").textContent="Edit username";document.getElementById("editFields").innerHTML=`<label class="field">Username<input name="value" value="${esc(data.username)}" required></label>`;document.getElementById("editForm").dataset.key="username";document.getElementById("editModal").classList.add("open")};
+document.getElementById("avatarFile").onchange=e=>{let file=e.target.files[0];if(!file)return;let reader=new FileReader();reader.onload=()=>{data.avatar=reader.result;save()};reader.readAsDataURL(file)};
+document.getElementById("saveMeasurements").onclick=()=>{let weight=+document.getElementById("weightInput").value||null,height=+document.getElementById("heightInput").value||null;if(weight||height){data.measurements.push({date:new Date().toISOString().slice(0,10),weight,height});save();document.getElementById("weightInput").value="";document.getElementById("heightInput").value=""}};
+const month=new Date().toISOString().slice(0,7),year=new Date().getFullYear().toString();if(data.counterMonth!==month){data.counters.books=0;data.counters.pieces=0;data.counterMonth=month}if(data.counterYear!==year){data.counters.events=0;data.counterYear=year}save();
+window.addEventListener("resize",drawAll);
+
+// Ask the browser to retain this site's local data where supported.
+if (navigator.storage && navigator.storage.persist) {
+  navigator.storage.persist().catch(()=>{});
+}
+if ("serviceWorker" in navigator && location.protocol.startsWith("http")) {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./service-worker.js").catch(()=>{}));
+}
+document.getElementById("exportData").addEventListener("click", () => {
+  const payload = {app:"PKS: sumluvinjourney", version:1, exportedAt:new Date().toISOString(), data};
+  const blob = new Blob([JSON.stringify(payload,null,2)], {type:"application/json"});
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement("a");
+  a.href=url; a.download="pks-backup-"+new Date().toISOString().slice(0,10)+".json";
+  document.body.appendChild(a); a.click(); a.remove(); URL.revokeObjectURL(url);
+});
+document.getElementById("importData").addEventListener("change", async e => {
+  const file=e.target.files && e.target.files[0]; if(!file)return;
+  try {
+    const payload=JSON.parse(await file.text());
+    const restored=payload && payload.app==="PKS: sumluvinjourney" && payload.data;
+    if(!restored) throw new Error("This file is not a PKS backup.");
+    if(!confirm("Restore this backup? It will replace the data currently stored in this browser.")) return;
+    data={...defaults,...payload.data};
+    save();
+    alert("PKS backup restored.");
+  } catch(err) { alert("Could not restore backup: "+err.message); }
+  finally { e.target.value=""; }
+});
+
+</script>
+</body></html>

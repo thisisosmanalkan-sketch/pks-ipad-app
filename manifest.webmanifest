@@ -1,0 +1,22 @@
+{
+  "name": "PKS: sumluvinjourney",
+  "short_name": "PKS",
+  "start_url": "./index.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1738e8",
+  "description": "A private personal development tracker.",
+  "icons": [
+    {
+      "src": "pks-icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "pks-icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
